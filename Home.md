@@ -42,7 +42,7 @@ The result of the comparison:
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/027aeada7f41a4335d7b4a5e630a1263-full.png)
 
 ## connected components
-This function in our implementation calls the connected component function with the vertex keys the algorithm still didn't check.
+This function in our implementation calls the connected component function with the vertexes keys the algorithm still didn't check.
 
 The result of the comparison:
 
