@@ -36,7 +36,7 @@ The result of the comparison:
 
 ## connected component
 we implement this function with the BFS algorithm on the graph and transpose graph.
-for the comparison, we translate this function into java and compared the run time with key 0. 
+for the comparison, we translated this function into java and compared the run time with key 0. 
 
 The result of the comparison:
 
