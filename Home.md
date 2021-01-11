@@ -12,11 +12,35 @@ This structure has the following classes:
 
 
 ### algorithms comparison 
-we compare our solution for this data structure algorithms on three algorithms: shortest path, connected component for a key, and for the all graph.
+we compare our solution for this data structure algorithms on three algorithms: shortest path, connected component for a key, and for all graph.
  
 ##  Legend 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/9e64206af7f3715a6a03a5f342a70c5b-full.jpg)
 our solution in python.
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/bcee4eedf920069b9b5c5587cf20bee6-full.jpg)
+our previous assignment in java with additional methods we added for the comparison.
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc55b777e052823be3b409f6d7fa15df-full.jpg)
+networkx class in python that represents graphs we compared with the DiGraph structure.
+
+## shortest path
+The three structures implement this question with the Dijkstra algorithm, in our solution we return a tuple with the path and the distance.
+the two rather structures need to perform two different functions to the same result.
+
+The result of the comparison:
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/4c1c9764e9f938b6459a2ccfcbce28df-full.png) 
+
+## connected component
+we implement this function with the BFS algorithm on the graph and transpose graph.
+for the comparison, we translate this function into java and compared the run time with key 0. 
+
+The result of the comparison:
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/027aeada7f41a4335d7b4a5e630a1263-full.png)
+
+  
 
 
 
