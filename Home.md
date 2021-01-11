@@ -8,7 +8,7 @@ This structure has the following classes:
 
 * GraphAlgo: class of the algorithms for this data structure include save, load, plot, shortest path, and connected component for a given key and for all graph.
 
-# plot graphs
+# graphs plot
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/49abda98e391804988e00b16aad26494-full.jpg)
 
