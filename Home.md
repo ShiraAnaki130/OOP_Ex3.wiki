@@ -14,6 +14,8 @@ GraphAlgo: This class of the algorithms for this data structure includes: save, 
 
 # graphs plot
 
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/7a0f261af94333aa20f8f79f1e2706a1-full.png)
+
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/49abda98e391804988e00b16aad26494-full.jpg)
 
 # algorithms comparison 
