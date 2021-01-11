@@ -45,6 +45,7 @@ The result of the comparison:
 This function in our implementation calls the connected component function with the vertex keys the algorithm still didn't check.
 
 The result of the comparison:
+
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc414060113038c94f8f40d3f4dcda65-full.png)
 
 
