@@ -2,11 +2,14 @@
 this project represents a data structure of a directed weighted graph in python.
 
 This structure has the following classes:
-* NodeData: This class represents the vertexes on the graph. each vertex keeps a dict with the keys and weight of the node connected with the direction from the node and a dict with the keys and weight of the node connected with the direction to the node.
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/3e6f8938a03c95ac16f55a63eda2792c-full.png)
+NodeData: This class represents the vertexes on the graph. each vertex keeps a dict with the keys and weight of the node connected with the direction from the node and a dict with the keys and weight of the node connected with the direction to the node.
 
-* DiGraph: This class represents a directed weighted graph and has methods: add nodes and edges, remove nodes and edges, and function that returns dict of all vertexes on the graph, dict of all the edges connected from a given key, and a dict of all the edges connected to a given key.
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/3e6f8938a03c95ac16f55a63eda2792c-full.png)
+DiGraph: This class represents a directed weighted graph and has methods: add nodes and edges, remove nodes and edges, and function that returns dict of all vertexes on the graph, dict of all the edges connected from a given key, and a dict of all the edges connected to a given key.
 
-* GraphAlgo: This class of the algorithms for this data structure includes: save, load, plot, shortest path, and connected component for a given key and for all the graph.
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/3e6f8938a03c95ac16f55a63eda2792c-full.png)
+GraphAlgo: This class of the algorithms for this data structure includes: save, load, plot, shortest path, and connected component for a given key and for all the graph.
 
 # graphs plot
 
