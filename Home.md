@@ -10,6 +10,7 @@ This structure has the following classes:
 
 # plot graphs
 
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/49abda98e391804988e00b16aad26494-full.jpg)
 
 # algorithms comparison 
 we compare our solution for this data structure algorithms on three algorithms: shortest path, connected component for a key, and for all graph.
