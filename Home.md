@@ -1,4 +1,4 @@
-### data structure
+# data structure
 this project represents a data structure of a directed weighted graph in python.
 
 This structure has the following classes:
@@ -8,10 +8,10 @@ This structure has the following classes:
 
 * GraphAlgo: class of the algorithms for this data structure include save, load, plot, shortest path, and connected component for a given key and for all graph.
 
-### plot graphs
+# plot graphs
 
 
-### algorithms comparison 
+# algorithms comparison 
 we compare our solution for this data structure algorithms on three algorithms: shortest path, connected component for a key, and for all graph.
  
 ##  Legend 
@@ -27,6 +27,7 @@ networkx class in python that represents graphs we compared with the DiGraph str
 ## shortest path
 The three structures implement this question with the Dijkstra algorithm, in our solution we return a tuple with the path and the distance.
 the two rather structures need to perform two different functions to the same result.
+for the comparison, we run the algorithm from the first node 0 to the biggest node on the graph. 
 
 The result of the comparison:
 
@@ -40,7 +41,13 @@ The result of the comparison:
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/027aeada7f41a4335d7b4a5e630a1263-full.png)
 
-  
+## connected components
+This function in our implementation calls the connected component function with the vertex keys the algorithm still didn't check.
+
+The result of the comparison:
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc414060113038c94f8f40d3f4dcda65-full.png)
+
+
 
 
 
