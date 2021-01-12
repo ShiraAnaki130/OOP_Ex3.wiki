@@ -31,12 +31,23 @@ our previous assignment in java with additional methods we added for the compari
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc55b777e052823be3b409f6d7fa15df-full.jpg)
 networkx class in python that represents graphs we compared with the DiGraph structure.
 
+### computer specs 
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/701fd541c7516e3bb7c47d72c2b3bd6b-full.jpg)
+CPU: i5-8265U
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/701fd541c7516e3bb7c47d72c2b3bd6b-full.jpg)
+CORES: 4
+
+![](https://cdn1.bbcode0.com/uploads/2021/1/11/701fd541c7516e3bb7c47d72c2b3bd6b-full.jpg)
+RAM: 8 G
+
 ## shortest path
 The three structures implement this question with the Dijkstra algorithm, in our solution we return a tuple with the path and the distance.
 the two rather structures need to perform two different functions to the same result.
 for the comparison, we run the algorithm from the first node 0 to the biggest key node on the graph. 
 
-**The results of the comparison** (time in seconds / tested graph):
+**The results of the comparison** (_time in seconds / tested graph_):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/4c1c9764e9f938b6459a2ccfcbce28df-full.png) 
 
@@ -44,14 +55,14 @@ for the comparison, we run the algorithm from the first node 0 to the biggest ke
 we implement this function with the BFS algorithm on the graph and transpose graph.
 for the comparison, we translated this function into java and compared the run time with key 0. 
 
-**The results of the comparison** (time in seconds / tested graph):
+**The results of the comparison** (_time in seconds / tested graph_):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/027aeada7f41a4335d7b4a5e630a1263-full.png)
 
 ## connected components
 This function in our implementation calls the connected component function with the vertexes keys the algorithm still didn't check.
 
-**The results of the comparison** (time in seconds / tested graph):
+**The results of the comparison** (_time in seconds / tested graph_):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc414060113038c94f8f40d3f4dcda65-full.png)
 
