@@ -36,7 +36,7 @@ The three structures implement this question with the Dijkstra algorithm, in our
 the two rather structures need to perform two different functions to the same result.
 for the comparison, we run the algorithm from the first node 0 to the biggest key node on the graph. 
 
-The result of the comparison:
+**The results of the comparison** (time in seconds / tested graph):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/4c1c9764e9f938b6459a2ccfcbce28df-full.png) 
 
@@ -44,14 +44,14 @@ The result of the comparison:
 we implement this function with the BFS algorithm on the graph and transpose graph.
 for the comparison, we translated this function into java and compared the run time with key 0. 
 
-The result of the comparison:
+**The results of the comparison** (time in seconds / tested graph):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/027aeada7f41a4335d7b4a5e630a1263-full.png)
 
 ## connected components
 This function in our implementation calls the connected component function with the vertexes keys the algorithm still didn't check.
 
-The result of the comparison:
+**The results of the comparison** (time in seconds / tested graph):
 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/bc414060113038c94f8f40d3f4dcda65-full.png)
 
