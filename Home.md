@@ -21,7 +21,7 @@ GraphAlgo: This class of the algorithms for this data structure includes: save, 
 # algorithms comparison 
 we compare our solution for this data structure algorithms on three algorithms: shortest path, connected component for a key, and for all graph.
  
-##  Legend 
+###  Legend 
 ![](https://cdn1.bbcode0.com/uploads/2021/1/11/9e64206af7f3715a6a03a5f342a70c5b-full.jpg)
 our solution in python.
 
